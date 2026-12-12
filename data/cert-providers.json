@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0.0",
+  "providers": {
+    "PSA": {
+      "name": "PSA Cert Verification",
+      "lookupType": "direct_url",
+      "urlTemplate": "https://www.psacard.com/cert/{cert}",
+      "pattern": "^[0-9]{5,12}$",
+      "example": "12345678"
+    },
+    "CGC": {
+      "name": "CGC Cards Cert Verification",
+      "lookupType": "direct_url",
+      "urlTemplate": "https://www.cgccards.com/certlookup/{cert}/",
+      "pattern": "^[0-9]{7,14}$",
+      "example": "1401001001001"
+    },
+    "BGS": {
+      "name": "Beckett BGS Card Lookup",
+      "lookupType": "direct_url",
+      "urlTemplate": "https://www.beckett.com/grading/card-lookup?item_type=BGS&item_id={cert}",
+      "pattern": "^[0-9]{6,12}$",
+      "example": "0012345678"
+    },
+    "SGC": {
+      "name": "SGC Cert Code Lookup",
+      "lookupType": "portal_form",
+      "urlTemplate": "https://www.gosgc.com/cert-code-lookup",
+      "pattern": "^[0-9]{5,10}$",
+      "example": "1234567",
+      "notes": "SGC certification lookup uses an interactive search form on gosgc.com."
+    },
+    "TAG": {
+      "name": "TAG DIG Report Verification",
+      "lookupType": "direct_url",
+      "urlTemplate": "https://my.taggrading.com/card/{cert}",
+      "pattern": "^[A-Za-z0-9]{6,12}$",
+      "example": "P1234567"
+    }
+  }
+}

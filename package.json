@@ -1,0 +1,60 @@
+{
+  "name": "trading-card-grading-standards",
+  "version": "1.0.0",
+  "description": "Open reference dataset, BGS subgrade calculator, defect ceiling rubric, and slab cert-lookup helpers for PSA, BGS, CGC, SGC, and TAG trading card grading.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    },
+    "./data/grading-scales.json": "./data/grading-scales.json",
+    "./data/defect-rubric.json": "./data/defect-rubric.json",
+    "./data/cert-providers.json": "./data/cert-providers.json"
+  },
+  "bin": {
+    "card-grading-standards": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "data",
+    "docs",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "trading-cards",
+    "card-grading",
+    "psa",
+    "bgs",
+    "beckett",
+    "cgc",
+    "sgc",
+    "tag-grading",
+    "pokemon-tcg",
+    "sports-cards",
+    "tcg",
+    "collectibles",
+    "subgrades",
+    "open-data"
+  ],
+  "author": "Matteo Giannessi (Buconero Apps)",
+  "license": "MIT",
+  "homepage": "https://cardgradingai.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Lolpo91/trading-card-grading-standards.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Lolpo91/trading-card-grading-standards/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

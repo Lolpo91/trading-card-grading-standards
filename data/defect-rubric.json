@@ -1,0 +1,141 @@
+{
+  "schemaVersion": "1.0.0",
+  "disclaimer": "Typical grade ceilings reflect widely observed hobby patterns (PSA-equivalent scale). Multiple minor defects compound and can lower the final grade further.",
+  "defects": [
+    {
+      "id": "structural_crease",
+      "name": "Structural crease (breaks paper fibers)",
+      "pillar": "surface",
+      "severity": "severe",
+      "typicalCeiling": 4,
+      "range": [2, 4],
+      "summary": "A visible bend that cracks ink or paper fibers usually caps a card at 4 or lower, even if corners and centering look mint."
+    },
+    {
+      "id": "light_surface_crease",
+      "name": "Light surface crease (single-sided, no paper break)",
+      "pillar": "surface",
+      "severity": "high",
+      "typicalCeiling": 6,
+      "range": [5, 6],
+      "summary": "A faint wrinkle visible under angled light that does not penetrate the opposite side typically caps grades around 5-6."
+    },
+    {
+      "id": "deep_dent",
+      "name": "Deep surface dent or binder ring impression",
+      "pillar": "surface",
+      "severity": "high",
+      "typicalCeiling": 6,
+      "range": [4, 6],
+      "summary": "Binder dents and hard pressure impressions are among the most common reasons otherwise pack-fresh cards come back as 5s or 6s."
+    },
+    {
+      "id": "light_indentation",
+      "name": "Light pinpoint indentation (angled-light only)",
+      "pillar": "surface",
+      "severity": "moderate",
+      "typicalCeiling": 7,
+      "range": [6, 7],
+      "summary": "Subtle fingernail or pack-roller dimples often drop an otherwise Mint 9 candidate down to 6 or 7."
+    },
+    {
+      "id": "deep_surface_scratch",
+      "name": "Deep foil or gloss surface scratch",
+      "pillar": "surface",
+      "severity": "high",
+      "typicalCeiling": 7,
+      "range": [6, 7],
+      "summary": "Scratches that break the holofoil layer or clear gloss coat are easily visible head-on and cap grades around 6-7."
+    },
+    {
+      "id": "hairline_holo_scratch",
+      "name": "Single faint hairline holo scratch",
+      "pillar": "surface",
+      "severity": "low",
+      "typicalCeiling": 9,
+      "range": [8, 9],
+      "summary": "One micro-scratch visible only under raking LED light typically prevents a 10 but can still achieve an 8 or 9."
+    },
+    {
+      "id": "print_lines",
+      "name": "Factory print lines (holo or chrome)",
+      "pillar": "surface",
+      "severity": "moderate",
+      "typicalCeiling": 9,
+      "range": [8, 9],
+      "summary": "Faint factory lines may still pull a 9 (occasionally 10 if barely perceptible), while prominent intersecting grid lines usually land at 8."
+    },
+    {
+      "id": "corner_ding_heavy",
+      "name": "Bent or blunted corner",
+      "pillar": "corners",
+      "severity": "high",
+      "typicalCeiling": 7,
+      "range": [5, 7],
+      "summary": "A crushed or visibly folded corner immediately drops a modern card out of Mint contention."
+    },
+    {
+      "id": "corner_whitening_dot",
+      "name": "Tiny white dot on one back corner",
+      "pillar": "corners",
+      "severity": "low",
+      "typicalCeiling": 9,
+      "range": [8, 9.5],
+      "summary": "A single pinpoint factory cut dot on the back can occasionally slip into a 10 depending on grader and overall eye appeal, but safely budgets as a 9."
+    },
+    {
+      "id": "heavy_edge_whitening",
+      "name": "Continuous edge whitening or silvering",
+      "pillar": "edges",
+      "severity": "moderate",
+      "typicalCeiling": 7,
+      "range": [6, 7],
+      "summary": "Visible white paper showing along multiple sections of an edge caps modern cards around 6-7."
+    },
+    {
+      "id": "light_edge_whitening",
+      "name": "Minor edge flecks / rough factory cut",
+      "pillar": "edges",
+      "severity": "low",
+      "typicalCeiling": 9,
+      "range": [8, 9],
+      "summary": "A couple of small white specks on the back border typically hold the card to an 8 or 9."
+    },
+    {
+      "id": "centering_60_40",
+      "name": "Front centering around 60/40",
+      "pillar": "centering",
+      "severity": "low",
+      "typicalCeiling": 9,
+      "range": [9, 10],
+      "summary": "Borderline for modern Gem Mint 10 standards (most graders prefer 55/45 or better); safely estimate Mint 9 unless eye appeal is exceptional."
+    },
+    {
+      "id": "centering_65_35",
+      "name": "Front centering around 65/35",
+      "pillar": "centering",
+      "severity": "moderate",
+      "typicalCeiling": 9,
+      "range": [8, 9],
+      "summary": "Noticeably off-center; generally ineligible for Gem Mint 10 and lands at 8-9 depending on the other three pillars."
+    },
+    {
+      "id": "centering_75_25",
+      "name": "Front centering 75/25 or worse",
+      "pillar": "centering",
+      "severity": "high",
+      "typicalCeiling": 7,
+      "range": [6, 7],
+      "summary": "Severe off-centering heavily restricts final grade (or triggers an OC qualifier where applicable)."
+    },
+    {
+      "id": "trimming_or_alteration",
+      "name": "Suspected trimming, recoloring, or chemical alteration",
+      "pillar": "authenticity",
+      "severity": "disqualifying",
+      "typicalCeiling": 0,
+      "range": [0, 0],
+      "summary": "Altered cards are rejected for numeric grading (returned ungraded or encapsulated as Authentic Altered)."
+    }
+  ]
+}

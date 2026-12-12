@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "1.0.0",
+  "disclaimer": "Reference compilation of publicly documented trading card grading scales. Grading companies periodically revise criteria; always verify current standards on the official grader website before submitting high-value cards.",
+  "companies": {
+    "PSA": {
+      "name": "Professional Sports Authenticator (PSA)",
+      "website": "https://www.psacard.com",
+      "usesSubgrades": false,
+      "usesHalfGrades": true,
+      "halfGradeNotes": "PSA awards half-grades from 1.5 through 8.5 for cards with strong eye appeal within their numeric tier; PSA does not issue 9.5.",
+      "grades": [
+        { "grade": 10, "label": "Gem Mint", "tier": "gem_mint", "summary": "Virtually perfect card with sharp corners, clean edges, original gloss, and strong centering (typically 55/45 or better on the front)." },
+        { "grade": 9, "label": "Mint", "tier": "mint", "summary": "Superb condition allowing one minor flaw such as slight wax/print spotting, minor edge wear, or slightly off-center borders." },
+        { "grade": 8.5, "label": "NM-MT+", "tier": "nm_mt_plus", "summary": "High-end Near Mint-Mint card with above-average eye appeal." },
+        { "grade": 8, "label": "NM-MT", "tier": "nm_mt", "summary": "Super-clean card on first glance, with slight wear on one or more corners, faint edge whitening, or minor surface imperfection." },
+        { "grade": 7, "label": "NM", "tier": "nm", "summary": "Slight surface wear visible upon close inspection, minor fraying on corners, and most original gloss retained." },
+        { "grade": 6, "label": "EX-MT", "tier": "ex_mt", "summary": "Visible surface wear or a light indentation/crease that does not break paper fibers; light corner rounding." },
+        { "grade": 5, "label": "EX", "tier": "ex", "summary": "Moderate corner rounding, minor edge chipping, noticeable surface scuffing, or a light surface crease." },
+        { "grade": 4, "label": "VG-EX", "tier": "vg_ex", "summary": "Lightly rounded corners, noticeable surface wear, and a light crease allowed." },
+        { "grade": 3, "label": "VG", "tier": "vg", "summary": "Visible wear throughout, rounded corners, and moderate creasing or scuffing." },
+        { "grade": 2, "label": "Good", "tier": "good", "summary": "Heavy wear, multiple creases, significant corner rounding, or noticeable discoloration." },
+        { "grade": 1.5, "label": "Fair", "tier": "fair", "summary": "Extreme wear and heavy creasing while remaining structurally intact." },
+        { "grade": 1, "label": "Poor", "tier": "poor", "summary": "Severe defects such as major creases, tears, pinholes, or extreme surface loss." }
+      ]
+    },
+    "BGS": {
+      "name": "Beckett Grading Services (BGS)",
+      "website": "https://www.beckett.com/grading",
+      "usesSubgrades": true,
+      "subgrades": ["centering", "corners", "edges", "surface"],
+      "usesHalfGrades": true,
+      "halfGradeNotes": "BGS issues half-grades from 1.5 through 9.5, plus two tiers of 10: Pristine (gold label) and Black Label Pristine (all four subgrades 10).",
+      "grades": [
+        { "grade": 10, "variant": "Black Label", "label": "Black Label Pristine", "tier": "pristine_black", "summary": "All four subgrades (Centering, Corners, Edges, Surface) score a perfect 10." },
+        { "grade": 10, "variant": "Gold Label", "label": "Pristine", "tier": "pristine", "summary": "Three 10 subgrades and one 9.5 subgrade; virtually flawless under magnification." },
+        { "grade": 9.5, "label": "Gem Mint", "tier": "gem_mint", "summary": "Typically requires at least three subgrades of 9.5+ with no subgrade below 9.0." },
+        { "grade": 9, "label": "Mint", "tier": "mint", "summary": "Sharp overall appearance with one minor flaw keeping a subgrade at 8.5 or 9.0." },
+        { "grade": 8.5, "label": "NM-MT+", "tier": "nm_mt_plus", "summary": "Above-average Near Mint-Mint card with strong presentation." },
+        { "grade": 8, "label": "NM-MT", "tier": "nm_mt", "summary": "Clean collector-grade card with light corner or edge imperfections." },
+        { "grade": 7, "label": "NM", "tier": "nm", "summary": "Minor visible flaws on corners, edges, or surface under close inspection." },
+        { "grade": 6, "label": "EX-MT", "tier": "ex_mt", "summary": "Noticeable wear or light indentation/flaw with solid structural integrity." },
+        { "grade": 5, "label": "EX", "tier": "ex", "summary": "Moderate wear, corner fuzzing, or light creasing." },
+        { "grade": 4, "label": "VG-EX", "tier": "vg_ex", "summary": "Obvious handling wear, rounded corners, and light creases." },
+        { "grade": 3, "label": "VG", "tier": "vg", "summary": "Significant wear and moderate creasing." },
+        { "grade": 2, "label": "Good", "tier": "good", "summary": "Heavy wear, creasing, and surface/edge degradation." },
+        { "grade": 1, "label": "Poor", "tier": "poor", "summary": "Severe structural or aesthetic damage." }
+      ]
+    },
+    "CGC": {
+      "name": "CGC Cards",
+      "website": "https://www.cgccards.com",
+      "usesSubgrades": false,
+      "usesHalfGrades": true,
+      "halfGradeNotes": "CGC Cards unified its scale around Gem Mint 10 and Pristine 10 (gold label) while retaining half-grades from 1.5 through 8.5.",
+      "grades": [
+        { "grade": 10, "variant": "Pristine", "label": "Pristine 10", "tier": "pristine", "summary": "Gold-label top tier: virtually flawless under magnification with 50/50 front centering." },
+        { "grade": 10, "variant": "Gem Mint", "label": "Gem Mint 10", "tier": "gem_mint", "summary": "Clean surface, sharp corners and edges, and 55/45 or better front centering." },
+        { "grade": 9, "label": "Mint", "tier": "mint", "summary": "High-grade card allowing one minor imperfection." },
+        { "grade": 8.5, "label": "NM/Mint+", "tier": "nm_mt_plus", "summary": "Strong Near Mint/Mint example with crisp visual appeal." },
+        { "grade": 8, "label": "NM/Mint", "tier": "nm_mt", "summary": "Light corner/edge wear or minor printing/surface imperfections." },
+        { "grade": 7, "label": "Near Mint", "tier": "nm", "summary": "Noticeable slight wear on corners, edges, or surface upon inspection." },
+        { "grade": 6, "label": "EX/NM", "tier": "ex_mt", "summary": "Moderate corner/edge wear or minor indentation/surface wear." },
+        { "grade": 5, "label": "Excellent", "tier": "ex", "summary": "Clear wear, rounded corners, or light crease." },
+        { "grade": 4, "label": "VG/EX", "tier": "vg_ex", "summary": "Substantial handling wear and light creasing." },
+        { "grade": 3, "label": "Very Good", "tier": "vg", "summary": "Pronounced wear, moderate creases, and surface dulling." },
+        { "grade": 2, "label": "Good", "tier": "good", "summary": "Heavy wear and multiple structural flaws." },
+        { "grade": 1, "label": "Poor", "tier": "poor", "summary": "Extreme damage, heavy creasing, or tears." }
+      ]
+    },
+    "SGC": {
+      "name": "Sportscard Guaranty (SGC)",
+      "website": "https://www.gosgc.com",
+      "usesSubgrades": false,
+      "usesHalfGrades": true,
+      "halfGradeNotes": "SGC uses half-grades through 9.5 and distinguishes Gem Mint 10 from Gold Label Pristine 10.",
+      "grades": [
+        { "grade": 10, "variant": "Gold Label", "label": "Pristine 10", "tier": "pristine", "summary": "Gold-label pristine card with virtually flawless centering, corners, edges, and surface." },
+        { "grade": 10, "variant": "Gem Mint", "label": "Gem Mint 10", "tier": "gem_mint", "summary": "Sharp corners, clean surface/edges, and 55/45 or better centering." },
+        { "grade": 9.5, "label": "Mint+", "tier": "mint_plus", "summary": "High-end Mint card just short of Gem Mint criteria." },
+        { "grade": 9, "label": "Mint", "tier": "mint", "summary": "Clean card with one minor flaw in centering, edges, corners, or surface." },
+        { "grade": 8.5, "label": "NM/MT+", "tier": "nm_mt_plus", "summary": "Strong Near Mint-Mint card with above-average visual appeal." },
+        { "grade": 8, "label": "NM/MT", "tier": "nm_mt", "summary": "Clean card with minor corner/edge touches or slight surface imperfection." },
+        { "grade": 7, "label": "NM", "tier": "nm", "summary": "Minor wear visible on close inspection while preserving strong gloss." },
+        { "grade": 6, "label": "EX/NM", "tier": "ex_mt", "summary": "Visible wear or a subtle surface indentation without paper break." },
+        { "grade": 5, "label": "EX", "tier": "ex", "summary": "Moderate corner rounding, edge wear, or a minor crease." },
+        { "grade": 4, "label": "VG/EX", "tier": "vg_ex", "summary": "Clear handling wear and light creasing." },
+        { "grade": 3, "label": "VG", "tier": "vg", "summary": "Heavy handling wear and moderate creases." },
+        { "grade": 2, "label": "Good", "tier": "good", "summary": "Pronounced creases, rounded corners, and heavy surface wear." },
+        { "grade": 1, "label": "Poor", "tier": "poor", "summary": "Severe structural damage." }
+      ]
+    },
+    "TAG": {
+      "name": "Technical Authentication & Grading (TAG)",
+      "website": "https://taggrading.com",
+      "usesSubgrades": true,
+      "usesHalfGrades": true,
+      "halfGradeNotes": "TAG pairs a 1-10 numeric grade with a 1000-point DIG (Digital Imaging & Grading) score on eligible tiers.",
+      "grades": [
+        { "grade": 10, "variant": "Pristine", "label": "Pristine 10", "digRange": [990, 1000], "tier": "pristine", "summary": "Top computer-vision tier (990-1000 DIG score) with minimal measurable defects." },
+        { "grade": 10, "variant": "Gem Mint", "label": "Gem Mint 10", "digRange": [950, 989], "tier": "gem_mint", "summary": "Gem Mint tier (950-989 DIG score) with clean geometry, edges, corners, and surface." },
+        { "grade": 9, "label": "Mint", "digRange": [850, 949], "tier": "mint", "summary": "Mint tier (850-949 DIG score) with minor measurable imperfection." },
+        { "grade": 8.5, "label": "NM-MT+", "digRange": [825, 849], "tier": "nm_mt_plus", "summary": "Upper Near Mint-Mint band." },
+        { "grade": 8, "label": "NM-MT", "digRange": [750, 824], "tier": "nm_mt", "summary": "Near Mint-Mint band with light measurable wear." },
+        { "grade": 7, "label": "NM", "digRange": [650, 749], "tier": "nm", "summary": "Near Mint condition with visible minor defects." },
+        { "grade": 6, "label": "EX-MT", "digRange": [550, 649], "tier": "ex_mt", "summary": "Moderate defects or light indentation." },
+        { "grade": 5, "label": "EX", "digRange": [450, 549], "tier": "ex", "summary": "Clear wear across one or more condition pillars." },
+        { "grade": 4, "label": "VG-EX", "digRange": [350, 449], "tier": "vg_ex", "summary": "Noticeable handling wear and creasing." },
+        { "grade": 3, "label": "VG", "digRange": [250, 349], "tier": "vg", "summary": "Pronounced wear and creasing." },
+        { "grade": 2, "label": "Good", "digRange": [150, 249], "tier": "good", "summary": "Heavy wear and structural defects." },
+        { "grade": 1, "label": "Poor", "digRange": [100, 149], "tier": "poor", "summary": "Severe damage." }
+      ]
+    }
+  }
+}
